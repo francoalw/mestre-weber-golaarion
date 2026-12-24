@@ -1,3 +1,4 @@
+import "../mw-rolagem.js";
 import { SKILL_ACTION_MAP, SKILL_ORDER, SKILL_ICONS } from "./skill-map.js";
 
 const MODULE_ID = "mestre-weber-golaarion";
